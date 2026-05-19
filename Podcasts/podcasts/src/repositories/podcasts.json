@@ -1,0 +1,56 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": ["esporte", "programação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": ["humor"]
+  },
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "NEYMAR JR - Inteligência Ltda #725",
+    "videoId": "a1B2c3D4e5F",
+    "categories": ["esporte", "futebol", "entretenimento"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "Emicida - Podpah #412",
+    "videoId": "f6G7h8I9j0K",
+    "categories": ["música", "rap", "cultura"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "GAVETA - Flow #515",
+    "videoId": "l1M2n3O4p5Q",
+    "categories": ["cinema", "edição", "youtube"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Bianca Andrade - Venus Podcast #188",
+    "videoId": "r6S7t8U9v0W",
+    "categories": ["empreendedorismo", "beleza", "internet"]
+  },
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "Sergio Sacani - Inteligência Ltda #301",
+    "videoId": "x1Y2z3A4b5C",
+    "categories": ["ciência", "espaço", "tecnologia"]
+  }
+]
